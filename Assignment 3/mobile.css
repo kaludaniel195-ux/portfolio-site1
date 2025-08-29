@@ -1,0 +1,205 @@
+@media(max-width:450px){
+
+
+
+
+
+
+header{
+    width: 100%;
+    height: 150px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 15px;
+    gap: 20px;
+}
+
+
+
+
+
+header nav{
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+}
+
+header nav a{
+    font-size: 13px;
+}
+
+
+
+.banner{
+    width: 100%;
+    height: 500px;
+    padding: 10px 45px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+
+
+}
+
+
+
+.banner span img{
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+   
+}
+
+.banner span p{
+    font-size: 18px;
+   
+}
+
+
+
+
+.banner div button{
+    padding: 15px 55px;
+    background-color: darkblue;
+    color: white;
+    font-size: 23px;
+    border-color: white;
+}
+
+
+
+.features{
+    width: 100%;
+    height: fit-content;
+    padding: 10px 45px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    
+}
+
+.features div{
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.features h1{
+   
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 90px;
+   
+}
+
+.features span{
+   
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.features span img{
+    width: 100%;
+    height: 250px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+
+  
+}
+
+.daniel{
+   
+    height: fit-content;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 40px;
+
+}
+
+.daniel div{
+  
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.daniel div h1{
+    margin-top: 70px;
+    font-size: 36px;
+    font-weight: 100;
+    margin-bottom: 40px;
+}
+
+.daniel span{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.daniel nav{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.daniel nav img{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid darkorange;
+}
+
+.daniel > span > div{
+     display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    gap: 30px;
+
+}
+
+.daniel > span > div > small > img{
+     width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid darkorange;
+}
+
+footer{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+}
+
+}

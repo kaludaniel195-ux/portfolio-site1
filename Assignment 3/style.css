@@ -1,0 +1,270 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    transition: 0.5s;
+}
+
+body{
+    width: 100%;
+    height: fit-content;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background-color: rgb(2, 2, 77);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+header span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+header img{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+header b{
+    font-size: 16px;
+    color: white;
+}
+
+header nav{
+    display: flex;
+    gap: 40px;
+}
+
+header nav a{
+    color: white;
+    font-size: 14px;
+}
+
+header nav a:hover{
+    color: darkorange;
+}
+
+main{
+    width: 100%;
+    height: fit-content;
+    position: relative;
+}
+
+.banner{
+    width: 100%;
+    height: 200px;
+   background-color: rgb(2, 2, 77);
+    padding: 10px 45px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    margin-bottom: 300px;
+
+}
+.banner span{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.banner span img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.banner span p{
+    font-size: 13px;
+    font-weight: bold;
+    color: white;
+}
+
+.banner div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.banner div p{
+    font-size: 26px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.banner div h1{
+    font-size: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.banner div button{
+    padding: 7px 40px;
+    cursor: pointer;
+    margin-top: 11px;
+    background-color: darkblue;
+    border: 1px solid white;
+    color: white;
+}
+
+.banner div button:hover{
+    background-color: blue;
+    color: black;
+    transition: 1.5s;
+}
+
+.features{
+    width: 100%;
+    height: 100px;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.features div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.features h1{
+    font-size: 36px;
+    font-weight: 100;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.features span{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.features span img{
+    width: 30%;
+    height: 40%;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   border: 1px solid darkorange;
+   margin-bottom: 250px;
+}
+
+.daniel{
+    background-color: whitesmoke;
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 40px;
+
+}
+
+.daniel div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.daniel div h1{
+    margin-top: 70px;
+    font-size: 36px;
+    font-weight: 100;
+    margin-bottom: 40px;
+}
+
+.daniel span{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.daniel nav{
+    display: flex;
+    width: 30%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    gap: 30px;
+}
+
+.daniel nav img{
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid darkorange;
+}
+
+.daniel > span > div{
+     display: flex;
+    width: 30%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid white;
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    gap: 30px;
+
+}
+
+.daniel > span > div > small > img{
+     width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid darkorange;
+}
+
+footer{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+}
